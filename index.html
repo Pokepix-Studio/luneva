@@ -3,138 +3,158 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Luneva — 3D Moon Observatory &amp; Lunar Almanac</title>
-  <meta name="description" content="Real-time 3D Moon Observatory, Selenographic Atlas, AR Skyfinder, 2026–2035 Eclipses, Pro Moon Photography Planner, and Lunar Almanac for iOS and Android." />
-  <link rel="icon" type="image/png" href="./icon.png" />
-  <style>
-    :root { --bg: #04060C; --card: #0B1222; --gold: #DFCFA6; --text: #F2F5FA; --muted: #8E9BB3; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: radial-gradient(circle at top, #0D162C 0%, var(--bg) 70%); color: var(--text); line-height: 1.65; padding: 48px 20px; min-height: 100vh; }
-    .wrap { max-width: 860px; margin: 0 auto; }
-    .topbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; gap: 16px; }
-    .brand { display: flex; align-items: center; gap: 14px; }
-    .brand img { width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,0.55); border: 1px solid rgba(223,207,166,0.3); }
-    .eyebrow { color: var(--gold); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; }
-    .lang-switch { display: inline-flex; background: rgba(13, 20, 38, 0.85); border: 1px solid rgba(223, 207, 166, 0.25); border-radius: 999px; padding: 3px; }
-    .lang-btn { background: transparent; border: none; color: var(--muted); font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 999px; cursor: pointer; transition: all 0.2s ease; }
-    .lang-btn.active { background: var(--gold); color: #050811; }
-    h1 { font-size: 38px; font-weight: 600; margin: 6px 0 14px; letter-spacing: -0.5px; }
-    p.lead { color: var(--muted); font-size: 17px; max-width: 680px; margin-bottom: 34px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-bottom: 32px; }
-    .card { background: rgba(13, 20, 38, 0.82); border: 1px solid rgba(223, 207, 166, 0.22); border-radius: 18px; padding: 22px; }
-    .card h3 { color: var(--gold); font-size: 15px; margin-bottom: 8px; }
-    .card p { color: var(--muted); font-size: 14px; }
-    footer { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 24px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; }
-    a { color: var(--gold); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: #D3DCEB; }
-  </style>
+  <title>Luneva — 3D Moon Observatory, AR Skyfinder &amp; Lunar Almanac</title>
+  <meta name="description" content="100% offline real-time 3D Moon observatory, Selenographic Apollo Atlas, AR Skyfinder, 2026–2035 Eclipse Simulator, 24–600mm Astrophotography Planner, and Lunar Almanac for iOS &amp; Android." />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <div class="topbar">
-      <div class="brand">
-        <img src="./icon.png" alt="Luneva App Icon" />
-        <div class="eyebrow" id="t-eyebrow">Luneva · iOS &amp; Android</div>
-      </div>
-      <div class="lang-switch" role="group" aria-label="Language Switcher">
-        <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
-        <button type="button" class="lang-btn" id="btn-vi" onclick="setLang('vi')">VI</button>
-      </div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="icon.png" alt="Luneva Icon" />
+        <span>Luneva</span>
+      </a>
+      <nav class="nav-links">
+        <a class="active" href="index.html">Overview</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms (EULA)</a>
+      </nav>
     </div>
+  </header>
 
-    <h1 id="t-title">3D Moon Observatory &amp; Precision Lunar Almanac</h1>
-    <p class="lead" id="t-lead">Experience a real-time 60/120fps 3D Moon globe with Apollo landing sites, AR Skyfinder, 2026–2035 Solar &amp; Blood Moon Eclipse maps, 24–600mm Astrophotography Planner, and East Asian Lunar Almanac — working 100% offline.</p>
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="pill">100% Offline Astronomy • iOS &amp; Android</span>
+        <h1>Precision 3D Moon Observatory, AR Skyfinder &amp; Lunar Almanac</h1>
+        <p class="lead">
+          Engineered for stargazers, astrophotographers, and traditional lunar calendar readers. Spin a living 60/120fps 3D Moon globe with Apollo landing sites, track live AR sky trajectories, simulate all 26 Solar &amp; Blood Moon Eclipses through 2035, and plan crisp 24–600mm lunar exposures anywhere under the night sky.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="#features">Explore Instruments</a>
+          <a class="btn" href="#screenshots">Inside the App</a>
+          <a class="btn" href="support.html">Support &amp; FAQ</a>
+        </div>
+        <div class="stats-row">
+          <div class="stat-item">
+            <strong>60 / 120 fps</strong>
+            <span>Real-Time 3D Moon &amp; Libration</span>
+          </div>
+          <div class="stat-item">
+            <strong>2026 – 2035</strong>
+            <span>26 Solar &amp; Blood Moon Eclipses</span>
+          </div>
+          <div class="stat-item">
+            <strong>8 Languages</strong>
+            <span>EN · VI · JA · KO · ZH · ES · FR · DE</span>
+          </div>
+        </div>
+      </div>
+      <div class="phone-frame">
+        <img src="shot-home.png" alt="Luneva Real-Time 3D Moon Observatory Screen" />
+      </div>
+    </section>
+
+    <div id="features" class="section-header">
+      <h2 class="section-title">Why Stargazers &amp; Photographers Choose Luneva</h2>
+      <p class="section-sub">Every astronomical ephemeris runs 100% locally on your device — zero account sign-up and zero cell signal required at dark-sky sites.</p>
+    </div>
 
     <div class="grid">
       <div class="card">
-        <h3 id="t-c1-h">Interactive 3D Moon Atlas</h3>
-        <p id="t-c1-p">Normal-mapped Tycho &amp; Copernicus crater relief, optical Lunar Libration, 29.5-day synodic time-lapse, and 10 historic spacecraft landing sites.</p>
+        <span class="card-badge">3D Selenography</span>
+        <h3>Interactive 3D Moon &amp; Apollo Atlas</h3>
+        <p>Rotate a normal-mapped 3D lunar sphere with live solar terminator shadows, optical Lunar Libration, 29.5-day synodic time-lapse, and 10 pinned Apollo, Chang'e, Chandrayaan-3, crater, and Maria landmarks.</p>
       </div>
       <div class="card">
-        <h3 id="t-c2-h">AR Skyfinder &amp; Planets</h3>
-        <p id="t-c2-p">360° tactical compass, live camera AR trajectory overlay, 10 annual Meteor Showers, and naked-eye conjunctions of Venus, Mars, Jupiter &amp; Saturn.</p>
+        <span class="card-badge">Live Sky Navigation</span>
+        <h3>360° Compass, AR Skyfinder &amp; Planets</h3>
+        <p>Align your phone with the live rear-camera AR sky overlay or indoor 3D sky dome to spot Moonrise, Culmination, Moonset, 10 annual Meteor Showers, and Venus, Mars, Jupiter &amp; Saturn.</p>
       </div>
       <div class="card">
-        <h3 id="t-c3-h">2026–2035 Eclipses &amp; Photo Pro</h3>
-        <p id="t-c3-p">Simulate 26 upcoming Solar &amp; Blood Moon Eclipses with local visibility maps, plus 24–600mm sensor framing, Looney-11 shutter &amp; NPF rule.</p>
+        <span class="card-badge">Decade Ephemeris</span>
+        <h3>2026–2035 Eclipse Observatory</h3>
+        <p>Simulate all 26 upcoming Total, Annular &amp; Partial Solar Eclipses and Blood Moon Lunar Eclipses with local obscuration percentages, contact timestamps, Saros series, and global visibility maps.</p>
       </div>
       <div class="card">
-        <h3 id="t-c4-h">Lunar Almanac &amp; Widgets</h3>
-        <p id="t-c4-p">Solar ↔ Lunar date converter (1900–2100), 24 Solar Terms, Auspicious Hours, recurring reminders, OLED Nightstand Clock &amp; Home/Lock Screen Widgets.</p>
+        <span class="card-badge">Astrophotography</span>
+        <h3>Pro 24–600mm Moon Photo Planner</h3>
+        <p>Preview exact Full-Frame and APS-C sensor framing before setting up your tripod, complete with Looney-11 phase shutter speeds, NPF maximum untracked exposure times, Golden Hour, and Blue Hour.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Cultural Heritage</span>
+        <h3>East Asian Lunar Almanac &amp; Converter</h3>
+        <p>Inspect Sexagenary Stem-Branch pillars, 24 Solar Terms, 6 Auspicious &amp; Inauspicious Hours, 12 Day Officers, 28 Mansions, bidirectional 1900–2100 Solar ↔ Lunar conversion, and recurring lunar reminders.</p>
+      </div>
+      <div class="card">
+        <span class="card-badge">Night Sky Ecosystem</span>
+        <h3>OLED Nightstand, Journal &amp; Widgets</h3>
+        <p>Preserve dark adaptation with a true-black OLED bedside clock featuring astronomical Red Night Vision, log personal sleep &amp; mood rhythms, and glance at Small, Medium, Large 7-Day &amp; Lock Screen Widgets.</p>
       </div>
     </div>
 
-    <div class="card" style="margin-bottom: 32px;">
-      <h3 id="t-sup-h">Customer Support &amp; Inquiries</h3>
-      <p id="t-sup-p">For questions, technical support, or assistance restoring your <strong>Luneva Pro</strong> subscription or lifetime unlock on iOS and Android, please contact us directly at <a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a>.</p>
+    <div id="screenshots" class="section-header">
+      <h2 class="section-title">Inside the App</h2>
+      <p class="section-sub">Crafted in a distraction-free Obsidian &amp; Champagne Lunar Gold interface for night-sky legibility.</p>
     </div>
 
-    <footer>
-      <span>© 2026 Pokepix Studio · Luneva (<code>com.luneva.tracker</code>)</span>
-      <span>
-        <a href="./privacy.html" id="t-priv">Privacy Policy</a> &nbsp;·&nbsp;
-        <a href="./terms.html" id="t-terms">Terms of Use (EULA)</a> &nbsp;·&nbsp;
+    <div class="shots">
+      <div class="shot-card">
+        <img src="shot-home.png" alt="Real-Time 3D Moon Globe & Vernier Scrubber" />
+        <strong>3D Moon Observatory</strong>
+        <span>24h Vernier Scrubber &amp; Telemetry</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-atlas.png" alt="Interactive 3D Selenographic & Apollo Atlas" />
+        <strong>3D Selenographic Atlas</strong>
+        <span>Apollo Landings, Craters &amp; Maria</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-calendar.png" alt="Lunar Calendar, Solar Terms & Date Converter" />
+        <strong>Precision Lunar Almanac</strong>
+        <span>Solar Terms, Auspicious Hours &amp; Converter</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-compass.png" alt="360 Compass, Planets & Meteor Showers" />
+        <strong>360° Sky Compass &amp; AR</strong>
+        <span>Moon Path, 4 Planets &amp; Meteor Showers</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-eclipse.png" alt="2026-2035 Solar & Blood Moon Eclipse Simulator" />
+        <strong>2026–2035 Eclipses</strong>
+        <span>Global Visibility Map &amp; Local Contacts</span>
+      </div>
+      <div class="shot-card">
+        <img src="shot-photo.png" alt="Pro 24-600mm Moon Photography Planner" />
+        <strong>Pro Moon Photo Planner</strong>
+        <span>24–600mm Sensor Scale, Looney-11 &amp; NPF</span>
+      </div>
+    </div>
+
+    <section class="support-banner">
+      <div>
+        <h3>Questions, Feedback, or Purchase Restoration?</h3>
+        <p>Visit our Support &amp; FAQ guide for step-by-step Widget setup, astrophotography tips, and troubleshooting — or reach Pokepix Studio directly anytime.</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn primary" href="support.html">Open Support &amp; FAQ</a>
+        <a class="btn" href="mailto:phamngoch474@gmail.com">Email Support</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 Pokepix Studio · Luneva (<code>com.luneva.tracker</code>). 100% Offline 3D Moon Observatory &amp; Lunar Almanac.</div>
+      <div class="footer-links">
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use (EULA)</a>
         <a href="https://pokepix-studio.github.io/app-ads.txt">app-ads.txt</a>
-      </span>
-    </footer>
-  </div>
-
-  <script>
-    const copy = {
-      en: {
-        title: "3D Moon Observatory & Precision Lunar Almanac",
-        lead: "Experience a real-time 60/120fps 3D Moon globe with Apollo landing sites, AR Skyfinder, 2026–2035 Solar & Blood Moon Eclipse maps, 24–600mm Astrophotography Planner, and East Asian Lunar Almanac — working 100% offline.",
-        c1h: "Interactive 3D Moon Atlas",
-        c1p: "Normal-mapped Tycho & Copernicus crater relief, optical Lunar Libration, 29.5-day synodic time-lapse, and 10 historic spacecraft landing sites.",
-        c2h: "AR Skyfinder & Planets",
-        c2p: "360° tactical compass, live camera AR trajectory overlay, 10 annual Meteor Showers, and naked-eye conjunctions of Venus, Mars, Jupiter & Saturn.",
-        c3h: "2026–2035 Eclipses & Photo Pro",
-        c3p: "Simulate 26 upcoming Solar & Blood Moon Eclipses with local visibility maps, plus 24–600mm sensor framing, Looney-11 shutter & NPF rule.",
-        c4h: "Lunar Almanac & Widgets",
-        c4p: "Solar ↔ Lunar date converter (1900–2100), 24 Solar Terms, Auspicious Hours, recurring reminders, OLED Nightstand Clock & Home/Lock Screen Widgets.",
-        suph: "Customer Support & Inquiries",
-        supp: 'For questions, technical support, or assistance restoring your <strong>Luneva Pro</strong> subscription or lifetime unlock on iOS and Android, please contact us directly at <a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a>.',
-        priv: "Privacy Policy",
-        terms: "Terms of Use (EULA)"
-      },
-      vi: {
-        title: "Đài Quan Sát Mặt Trăng 3D & Lịch Âm Đông Á",
-        lead: "Trải nghiệm Mặt Trăng 3D thời gian thực 60/120fps, bản đồ tàu đổ bộ Apollo, La bàn & AR Ngắm Trăng, Đài Thiên Thực 2026–2035, Trợ lý Chụp Trăng 24–600mm và Lịch Âm Việt Nam hoàn toàn ngoại tuyến.",
-        c1h: "Bản Đồ Mặt Trăng 3D",
-        c1p: "Đổ bóng địa hình hố va chạm Tycho & Copernicus, Lắc lư Quang học (Libration), tua nhanh 29.5 ngày và 10 mốc tàu vũ trụ lịch sử.",
-        c2h: "La Bàn, Camera AR & Hành Tinh",
-        c2p: "La bàn 360°, phủ quỹ đạo bầu trời qua Camera AR, 10 Mưa sao băng hàng năm cùng Sao Kim, Sao Hỏa, Sao Mộc & Sao Thổ.",
-        c3h: "Thiên Thực 2035 & Chụp Trăng Pro",
-        c3p: "Mô phỏng 26 kỳ Nhật thực & Trăng Máu kèm bản đồ che khuất tại vị trí của bạn, khung ngắm 24–600mm, tốc độ Looney-11 & NPF.",
-        c4h: "Lịch Âm & Hệ Sinh Thái Widget",
-        c4p: "Đổi ngày Âm ↔ Dương (1900–2100), 24 Tiết khí, Giờ Hoàng Đạo, Nhắc lịch Rằm/Mùng 1, Đồng hồ đầu giường OLED & Widget đa cỡ.",
-        suph: "Hỗ Trợ Khách Hàng",
-        supp: 'Mọi câu hỏi, góp ý hoặc hỗ trợ khôi phục gói <strong>Luneva Pro</strong> trên iOS và Android, vui lòng liên hệ trực tiếp qua email: <a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a>.',
-        priv: "Chính sách Bảo mật",
-        terms: "Điều khoản Sử dụng (EULA)"
-      }
-    };
-    function setLang(lang) {
-      const d = copy[lang] || copy.en;
-      document.documentElement.lang = lang;
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
-      document.getElementById('t-title').textContent = d.title;
-      document.getElementById('t-lead').textContent = d.lead;
-      document.getElementById('t-c1-h').textContent = d.c1h;
-      document.getElementById('t-c1-p').textContent = d.c1p;
-      document.getElementById('t-c2-h').textContent = d.c2h;
-      document.getElementById('t-c2-p').textContent = d.c2p;
-      document.getElementById('t-c3-h').textContent = d.c3h;
-      document.getElementById('t-c3-p').textContent = d.c3p;
-      document.getElementById('t-c4-h').textContent = d.c4h;
-      document.getElementById('t-c4-p').textContent = d.c4p;
-      document.getElementById('t-sup-h').textContent = d.suph;
-      document.getElementById('t-sup-p').innerHTML = d.supp;
-      document.getElementById('t-priv').textContent = d.priv;
-      document.getElementById('t-terms').textContent = d.terms;
-    }
-  </script>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

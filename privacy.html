@@ -3,48 +3,76 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Luneva (com.luneva.tracker)</title>
-  <link rel="icon" type="image/png" href="./icon.png" />
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #04060C; color: #F2F5FA; line-height: 1.7; padding: 40px 20px; }
-    .wrap { max-width: 780px; margin: 0 auto; }
-    h1 { color: #DFCFA6; font-size: 28px; margin-bottom: 6px; }
-    h2 { color: #DFCFA6; font-size: 18px; margin-top: 26px; margin-bottom: 8px; }
-    p, li { color: #B8C2D6; font-size: 15px; margin-bottom: 10px; }
-    ul { padding-left: 20px; }
-    .meta { color: #8E9BB3; font-size: 13px; margin-bottom: 24px; }
-    hr { border: none; border-top: 1px solid rgba(255,255,255,0.1); margin: 32px 0; }
-    a { color: #DFCFA6; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: #D3DCEB; }
-  </style>
+  <title>Privacy Policy — Luneva</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <h1>Privacy Policy — Luneva</h1>
-    <div class="meta">Effective Date: November 28, 2026 · Publisher: Pokepix Studio · App ID: <code>com.luneva.tracker</code></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="icon.png" alt="Luneva Icon" />
+        <span>Luneva</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms (EULA)</a>
+      </nav>
+    </div>
+  </header>
 
-    <h2>1. On-Device Astronomical &amp; Personal Data Processing</h2>
-    <p>Luneva computes all 3D lunar phases, selenographic coordinates, planetary positions, eclipse contact times, and Lunar Almanac conversions locally on your device. Personal Lunar Reminders and Lunar Sleep &amp; Mood Journal entries are stored strictly on your device (local storage / App Group container) and are never uploaded to external developer servers.</p>
+  <main class="container">
+    <article class="doc-shell">
+      <span class="pill emerald">On-Device Astronomy • Transparent Privacy</span>
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> November 28, 2026 &nbsp;•&nbsp; <strong>Publisher:</strong> Pokepix Studio &nbsp;•&nbsp; <strong>App ID:</strong> <code>com.luneva.tracker</code></p>
 
-    <h2>2. Location &amp; Sensor Permissions</h2>
-    <ul>
-      <li><strong>Location (When In Use):</strong> Used solely on-device to calculate accurate local Moonrise, Moonset, Culmination, Solar and Lunar Eclipse obscuration, and Home/Lock Screen Widget synchronization. Your GPS coordinates are never sold or transmitted to our own servers.</li>
-      <li><strong>Camera (AR Skyfinder):</strong> Live rear camera video frames are rendered strictly in real time on your screen so you can align the Moon and planetary trajectories against the sky. Luneva never records, saves, or uploads photos or video.</li>
-    </ul>
+      <div class="callout emerald">
+        <strong>Privacy Summary in Plain English:</strong> Luneva requires <strong>zero user accounts and operates zero developer cloud servers</strong>. Every 3D lunar calculation, GPS coordinate, custom lunar reminder, and sleep/mood journal entry stays 100% locally on your personal device. The free edition displays ads via Google AdMob under strict Apple ATT and Google UMP (GDPR/CCPA) user consent controls, while <strong>Luneva Pro</strong> disables all advertising requests completely.
+      </div>
 
-    <h2>3. Advertising, ATT &amp; GDPR/CCPA Consent (Google AdMob &amp; UMP)</h2>
-    <p>The free edition of Luneva displays advertisements served by <strong>Google AdMob</strong> (Google Mobile Ads SDK). Depending on your region and consent preferences, Google AdMob may collect device identifiers (such as Advertising ID / IDFA), coarse IP-based location, app interaction metrics, and crash diagnostics for ad delivery, measurement, and fraud prevention.</p>
-    <p>In regions subject to GDPR, UK GDPR, or CCPA, Luneva presents Google's User Messaging Platform (UMP) consent form and Apple's App Tracking Transparency (ATT) prompt prior to requesting personalized ads. You may review or withdraw ad consent at any time inside <em>Luneva → Settings → Ad Privacy &amp; Consent Choices (GDPR)</em>. Subscribing to or unlocking <strong>Luneva Pro</strong> disables all advertising requests.</p>
+      <h2>1. On-Device Astronomical &amp; Personal Data Storage</h2>
+      <ul>
+        <li><strong>No Account Registration:</strong> You never provide your name, email address, phone number, or login credentials to use Luneva.</li>
+        <li><strong>100% Local Personal Records:</strong> Recurring Lunar Reminders and Lunar Sleep &amp; Mood Journal logs are stored strictly inside local on-device storage (and shared locally with your own iOS Widgets via Apple App Group container). Pokepix Studio never receives, views, or backs up these records on external servers.</li>
+      </ul>
 
-    <h2>4. In-App Purchases</h2>
-    <p>All Luneva Pro subscriptions and lifetime unlocks are processed directly and securely by Apple (StoreKit 2) on iOS and Google Play Billing on Android. Luneva never receives or stores your credit card or payment credentials.</p>
+      <h2>2. Optional Device Permissions (Location, Camera &amp; Notifications)</h2>
+      <ul>
+        <li><strong>Location (When In Use — Optional):</strong> Used solely on-device to compute accurate local Moonrise, Moonset, Culmination, Solar/Lunar Eclipse obscuration, and Widget updates. Your precise GPS coordinates are never transmitted to developer servers. Built-in city presets are available if you decline GPS access.</li>
+        <li><strong>Camera (AR Skyfinder — Optional):</strong> Live rear-camera frames are rendered strictly in real time on your screen to overlay lunar and planetary trajectories. Luneva never records, stores, or uploads photos or video.</li>
+        <li><strong>Local Notifications (Optional):</strong> Full Moon, New Moon, Golden Hour, and custom Lunar Calendar reminders are scheduled locally by your operating system without external push notification servers.</li>
+      </ul>
 
-    <h2>5. Contact Us</h2>
-    <p>If you have any privacy questions or inquiries, please contact Pokepix Studio at <a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a>.</p>
+      <h2>3. Advertising, Apple ATT &amp; GDPR/CCPA Consent (Google AdMob)</h2>
+      <p>To support free access, the free tier of Luneva integrates the <strong>Google Mobile Ads SDK (Google AdMob)</strong>. Depending on your region and explicit permission choices, Google AdMob may process device advertising identifiers (IDFA on iOS / AAID on Android), coarse IP-based location, ad interaction events, and crash diagnostics for ad serving, frequency capping, and fraud prevention under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+      <ul>
+        <li><strong>App Tracking Transparency (iOS):</strong> Luneva never accesses your iOS Advertising Identifier (IDFA) unless you explicitly grant permission via Apple's system ATT prompt.</li>
+        <li><strong>GDPR, UK-GDPR &amp; CCPA Consent (Google UMP):</strong> Users in regulated regions are presented with Google's certified User Messaging Platform consent dialog and may modify or withdraw consent anytime inside <em>Luneva → Settings → Ad Privacy &amp; Consent Choices (GDPR)</em>.</li>
+        <li><strong>Zero Ads in Luneva Pro:</strong> Subscribing to or unlocking Luneva Pro immediately disables all AdMob banner and interstitial ad requests.</li>
+      </ul>
 
-    <hr />
-    <p><a href="./index.html">← Back to Luneva Home</a> &nbsp;·&nbsp; <a href="./terms.html">Terms of Use (EULA)</a></p>
-  </div>
+      <h2>4. In-App Purchases &amp; Billing</h2>
+      <p>Optional <strong>Luneva Pro</strong> subscriptions and lifetime unlocks are processed exclusively by <strong>Apple Inc.</strong> (App Store / StoreKit 2) on iOS and <strong>Google LLC</strong> (Google Play Billing) on Android. Pokepix Studio never receives or stores your payment card or billing details.</p>
+
+      <h2>5. Your Data Deletion Controls &amp; Contact Information</h2>
+      <p>Because all personal journal entries and reminders reside solely on your device, you can delete individual entries inside the app or permanently erase all local data at any time by uninstalling Luneva.</p>
+      <p>If you have any questions about this Privacy Policy, please visit our <a href="support.html">Support &amp; FAQ Page</a> or email Pokepix Studio at <strong><a href="mailto:phamngoch474@gmail.com">phamngoch474@gmail.com</a></strong>.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 Pokepix Studio · Luneva (<code>com.luneva.tracker</code>). 100% Offline 3D Moon Observatory &amp; Lunar Almanac.</div>
+      <div class="footer-links">
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use (EULA)</a>
+        <a href="https://pokepix-studio.github.io/app-ads.txt">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
